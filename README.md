@@ -69,24 +69,4 @@ I'm into console modding, figuring out how things work, and making tools I can s
 
 I build small web tools and project pages. The [NullGlyph site](https://iamchump.github.io/NullGlyph/) has screenshots, install instructions, and the Windows download.
 
-## Neon palette previews
-
-<details>
-  <summary>🩵 Neon Cyan</summary>
-
-  <img src="assets/palette-cyan.png" alt="iAmChump banner and glyphs in neon cyan" width="680">
-</details>
-
-<details>
-  <summary>🩷 Hot Pink</summary>
-
-  <img src="assets/palette-pink.png" alt="iAmChump banner and glyphs in hot pink" width="680">
-</details>
-
-<details>
-  <summary>💚 Neon Lime</summary>
-
-  <img src="assets/palette-lime.png" alt="iAmChump banner and glyphs in neon lime" width="680">
-</details>
-
 [Emoji artwork credits](assets/intro-credits.md)
