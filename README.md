@@ -1,7 +1,7 @@
 <p align="center">
-  <a href="#playstation-homebrew"><img src="assets/nav-homebrew.png" alt="Homebrew" width="205"></a>
-  <a href="#windows-apps"><img src="assets/nav-windows.png" alt="Windows Apps" width="205"></a>
-  <a href="#web-tools"><img src="assets/nav-web.png" alt="Web Tools" width="205"></a>
+  <a href="#playstation-homebrew"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/nav-homebrew.png"><img src="assets/nav-homebrew.gif" alt="Homebrew" width="205"></picture></a>
+  <a href="#windows-apps"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/nav-windows.png"><img src="assets/nav-windows.gif" alt="Windows Apps" width="205"></picture></a>
+  <a href="#web-tools"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/nav-web.png"><img src="assets/nav-web.gif" alt="Web Tools" width="205"></picture></a>
 </p>
 
 <picture>
