@@ -13,6 +13,37 @@ I make free, open-source projects for the communities I’m part of. I’m into 
   <a href="https://github.com/iAmChump?tab=repositories"><img src="assets/repositories.png" alt="Browse repositories" width="223"></a>
 </p>
 
+## Neon Debugger
+
+**Play on this profile.** The scene’s flashlight went from off to on. Its address should change, while the lift and vault controls stayed untouched. Which address tracks the flashlight?
+
+| Address | Before | After |
+| :-- | --: | --: |
+| `0x10B0` | 12 | 12 |
+| `0x10C0` | 24 | 31 |
+| `0x10D0` | 8 | 8 |
+
+<details>
+<summary>Verify 0x10B0</summary>
+
+**Steady.** Its value was 12 in both snapshots. Try the address whose value moved.
+
+</details>
+<details>
+<summary>Verify 0x10C0</summary>
+
+**Case closed.** The value moved from 24 to 31 when the flashlight changed.
+
+</details>
+<details>
+<summary>Verify 0x10D0</summary>
+
+**Steady.** Its value stayed at 8. That rules it out.
+
+</details>
+
+**[Play the full Neon Debugger →](https://iamchump.github.io/iAmChump/)** Toggle the scene controls, narrow down the candidates, and race the clock. The game uses simulated memory in your browser.
+
 ## Featured project
 
 <a href="https://iamchump.github.io/NullGlyph/">

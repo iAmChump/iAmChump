@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="A browser puzzle. Find a signal in simulated memory with changed and unchanged scans.">
+  <meta name="theme-color" content="#0e0a15">
+  <title>Neon Debugger · iAmChump</title>
+  <link rel="stylesheet" href="./style.css">
+  <script type="module" src="./game.js"></script>
+</head>
+<body>
+  <header class="top">
+    <a href="https://github.com/iAmChump" class="profile-link">← <span>iAmChump</span></a>
+    <button type="button" class="outline" id="new-case">New case <span aria-hidden="true">↻</span></button>
+  </header>
+  <main>
+    <header class="hero">
+      <div>
+        <p class="eyebrow"><span class="live-dot"></span> Simulated memory</p>
+        <h1>Neon <em>Debugger</em></h1>
+        <p>Change the scene. Scan the values. Find the signal.</p>
+      </div>
+      <div class="signal-art" aria-hidden="true">
+        <i></i><i></i><i></i><b>≋</b>
+      </div>
+    </header>
+    <div class="desk">
+      <aside class="sidebar" aria-label="Case and scene controls">
+        <section class="panel case" aria-labelledby="case-title">
+          <div class="case-head">
+            <p class="eyebrow">Case file</p>
+            <span class="timer" id="timer" aria-label="Elapsed time">00:00</span>
+          </div>
+          <h2 id="case-title"></h2>
+          <p id="case-description"></p>
+          <details>
+            <summary>How to scan</summary>
+            <ol>
+              <li>Toggle the target switch, then scan <b>Changed</b>.</li>
+              <li>Toggle each other switch separately and scan <b>Unchanged</b> after each one.</li>
+              <li>Select an address and verify it.</li>
+            </ol>
+          </details>
+        </section>
+        <section class="panel scene" aria-labelledby="scene-title">
+          <h2 id="scene-title">Scene controls</h2>
+          <p>Toggle one switch before each scan.</p>
+          <div id="switches"></div>
+        </section>
+      </aside>
+      <section class="panel scanner" aria-labelledby="scanner-title">
+        <div class="scanner-head">
+          <div>
+            <p class="eyebrow">Live snapshot</p>
+            <h2 id="scanner-title">Memory scanner</h2>
+          </div>
+          <span class="hits" id="hits"></span>
+        </div>
+        <div class="scan-actions">
+          <button type="button" id="changed" class="scan-button main-action">Changed <span aria-hidden="true">∆</span></button>
+          <button type="button" id="unchanged" class="scan-button">Unchanged <span aria-hidden="true">=</span></button>
+          <button type="button" id="undo" class="outline">Undo scan</button>
+        </div>
+        <p class="snapshot" id="snapshot"></p>
+        <div class="table-wrap">
+          <table>
+            <caption class="sr-only">Candidate addresses and their snapshot and current values</caption>
+            <thead><tr><th scope="col">Address</th><th scope="col">Snapshot</th><th scope="col">Current</th><th scope="col" class="change-column">Signal</th></tr></thead>
+            <tbody id="rows"></tbody>
+          </table>
+        </div>
+        <div class="scanner-foot">
+          <button type="button" id="verify" class="main-action">Verify address</button>
+          <button type="button" id="reset" class="outline">Reset case</button>
+        </div>
+        <p id="status" role="status" class="status"></p>
+      </section>
+    </div>
+    <noscript><p>The full game needs JavaScript. <a href="https://github.com/iAmChump#neon-debugger">Play the profile case instead.</a></p></noscript>
+  </main>
+</body>
+</html>
