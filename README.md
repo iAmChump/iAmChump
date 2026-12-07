@@ -45,7 +45,10 @@
 ## Windows apps
 
 <a href="https://iamchump.github.io/NullGlyph/">
-  <img src="assets/nullglyph-card.png" alt="NullGlyph, a Windows icon, emoji, and sticker picker. Visit the project site." width="1060">
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/nullglyph-card.png">
+    <img src="assets/nullglyph-card-motion.gif" alt="NullGlyph, a Windows icon, emoji, and sticker picker. Visit the project site." width="1060">
+  </picture>
 </a>
 
 **NullGlyph** is a compact Windows picker for SVG icons, emoji, stickers, and GIFs. Browse the library offline, copy a glyph into your work, or export it with credits. [Browse the source](https://github.com/iAmChump/NullGlyph)
