@@ -3,18 +3,22 @@
   <img src="assets/nameplate.gif" alt="iAmChump. Open source and community builds." width="1060">
 </picture>
 
-<h2>
-  <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-rotation-still.png">
-    <img src="assets/intro-rotation.gif" alt="Hey, I am chump. I like coding. I like modding. I build tools I wish existed. I’m into PlayStation homebrew. I make free tools for the community. I turn side quests into software." width="680">
-  </picture>
-</h2>
+<picture>
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/typed-heading-light.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/typed-heading-dark.png">
+  <source media="(prefers-color-scheme: light)" srcset="assets/typed-heading-light.gif">
+  <img src="assets/typed-heading-dark.gif" alt="I am chump. I like coding, build tools I wish existed, and make free tools for the community. I’m into PlayStation homebrew and turn side quests into software." width="680">
+</picture>
 
 <picture>
-  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/intro-bio-mobile-still.png">
-  <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-bio-still.png">
-  <source media="(max-width: 600px)" srcset="assets/intro-bio-mobile.gif">
-  <img src="assets/intro-bio.gif" width="960" alt="I make free, open-source projects for the communities I’m part of. I’m into PlayStation homebrew and console modding, and I also build Windows apps and web tools. A lot of my projects start with something I wanted to use myself and turn into something worth sharing.">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/typed-bio-mobile-light.png">
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/typed-bio-mobile-dark.png">
+  <source media="(prefers-color-scheme: light) and (prefers-reduced-motion: reduce)" srcset="assets/typed-bio-wide-light.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/typed-bio-wide-dark.png">
+  <source media="(max-width: 600px) and (prefers-color-scheme: light)" srcset="assets/typed-bio-mobile-light.gif">
+  <source media="(max-width: 600px)" srcset="assets/typed-bio-mobile-dark.gif">
+  <source media="(prefers-color-scheme: light)" srcset="assets/typed-bio-wide-light.gif">
+  <img src="assets/typed-bio-wide-dark.gif" width="960" alt="I make free, open-source projects for the communities I’m part of. 👋 I’m into PlayStation homebrew and console modding, and I also build Windows apps and web tools. 💻 A lot of my projects start with something I wanted to use myself and turn into something worth sharing. ✨">
 </picture>
 
 <p align="center">
@@ -30,3 +34,5 @@
 </a>
 
 **NullGlyph** is a compact Windows picker for SVG icons, emoji, stickers, and GIFs. Browse the library offline, copy a glyph into your work, or export it with credits. [Browse the source](https://github.com/iAmChump/NullGlyph)
+
+[Emoji artwork credits](assets/intro-credits.md)
