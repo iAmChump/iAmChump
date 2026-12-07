@@ -5,8 +5,8 @@
 
 <h2>
   <picture>
-    <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-title-still.png">
-    <img src="assets/intro-title.gif" alt="Hey, I am chump. I like coding. I like modding." width="560">
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-rotation-still.png">
+    <img src="assets/intro-rotation.gif" alt="Hey, I am chump. I like coding. I like modding. I build tools I wish existed. I’m into PlayStation homebrew. I make free tools for the community. I turn side quests into software." width="680">
   </picture>
 </h2>
 
