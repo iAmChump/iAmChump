@@ -37,9 +37,9 @@
 </picture>
 
 <p align="center">
-  <a href="https://iamchump.github.io/NullGlyph/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/explore.png"><img src="assets/explore.gif" alt="Explore NullGlyph" width="223"></picture></a>
-  <a href="https://github.com/iAmChump/NullGlyph/releases/latest"><img src="assets/download.png" alt="Download NullGlyph for Windows" width="223"></a>
-  <a href="https://github.com/iAmChump?tab=repositories"><img src="assets/repositories.png" alt="Browse repositories" width="223"></a>
+  <a href="https://iamchump.github.io/NullGlyph/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/explore.png"><img src="assets/explore-motion.gif" alt="Explore NullGlyph" width="223"></picture></a>
+  <a href="https://github.com/iAmChump/NullGlyph/releases/latest"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/download.png"><img src="assets/download.gif" alt="Download NullGlyph for Windows" width="223"></picture></a>
+  <a href="https://github.com/iAmChump?tab=repositories"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/repositories.png"><img src="assets/repositories.gif" alt="Browse repositories" width="223"></picture></a>
 </p>
 
 ## Windows apps
