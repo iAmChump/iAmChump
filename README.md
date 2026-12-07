@@ -1,22 +1,22 @@
-<div align="center">
+<picture>
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/nameplate-still.png">
+  <img src="assets/nameplate.gif" alt="iAmChump. Open source and community builds." width="1060">
+</picture>
 
-<h1>iAmChump</h1>
-<p>I build Windows tools with a neon-purple finish.</p>
+## Hey, I’m iAmChump
 
-[![NullGlyph](https://img.shields.io/badge/Featured-NullGlyph-873FE0?style=for-the-badge)](https://iamchump.github.io/NullGlyph/)
-[![Windows downloads](https://img.shields.io/badge/Get-NullGlyph_for_Windows-C895FF?style=for-the-badge)](https://github.com/iAmChump/NullGlyph/releases/latest)
+I make free, open-source projects for the communities I’m part of. I’m into **PlayStation homebrew and console modding**, and I also build **Windows apps and web tools**. A lot of my projects start with something I wanted to use myself and turn into something worth sharing.
 
-</div>
+<p align="center">
+  <a href="https://iamchump.github.io/NullGlyph/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/explore.png"><img src="assets/explore.gif" alt="Explore NullGlyph" width="223"></picture></a>
+  <a href="https://github.com/iAmChump/NullGlyph/releases/latest"><img src="assets/download.png" alt="Download NullGlyph for Windows" width="223"></a>
+  <a href="https://github.com/iAmChump?tab=repositories"><img src="assets/repositories.png" alt="Browse repositories" width="223"></a>
+</p>
 
 ## Featured project
 
-<table>
-<tr>
-<td width="36%" valign="middle"><a href="https://iamchump.github.io/NullGlyph/"><img src="https://raw.githubusercontent.com/iAmChump/NullGlyph/main/docs/assets/picker.jpg" alt="NullGlyph’s neon-purple icon and emoji picker" width="245"></a></td>
-<td valign="middle">
-<h2>NullGlyph</h2>
-<p>Find SVG icons, emoji, and stickers in a compact picker for Windows. Copy a glyph into your work or export it with credits.</p>
-<p><a href="https://iamchump.github.io/NullGlyph/">Explore the project</a> · <a href="https://github.com/iAmChump/NullGlyph/releases/latest">Download</a> · <a href="https://github.com/iAmChump/NullGlyph">Browse the source</a></p>
-</td>
-</tr>
-</table>
+<a href="https://iamchump.github.io/NullGlyph/">
+  <img src="assets/nullglyph-card.png" alt="NullGlyph, a Windows icon, emoji, and sticker picker. Visit the project site." width="1060">
+</a>
+
+**NullGlyph** is a compact Windows picker for SVG icons, emoji, stickers, and GIFs. Browse the library offline, copy a glyph into your work, or export it with credits. [Browse the source](https://github.com/iAmChump/NullGlyph)
