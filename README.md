@@ -3,9 +3,19 @@
   <img src="assets/nameplate.gif" alt="iAmChump. Open source and community builds." width="1060">
 </picture>
 
-## Hey, I’m iAmChump
+<h2>
+  <picture>
+    <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-title-still.png">
+    <img src="assets/intro-title.gif" alt="Hey, I am chump. I like coding. I like modding." width="560">
+  </picture>
+</h2>
 
-I make free, open-source projects for the communities I’m part of. I’m into **PlayStation homebrew and console modding**, and I also build **Windows apps and web tools**. A lot of my projects start with something I wanted to use myself and turn into something worth sharing.
+<picture>
+  <source media="(max-width: 600px) and (prefers-reduced-motion: reduce)" srcset="assets/intro-bio-mobile-still.png">
+  <source media="(prefers-reduced-motion: reduce)" srcset="assets/intro-bio-still.png">
+  <source media="(max-width: 600px)" srcset="assets/intro-bio-mobile.gif">
+  <img src="assets/intro-bio.gif" width="960" alt="I make free, open-source projects for the communities I’m part of. I’m into PlayStation homebrew and console modding, and I also build Windows apps and web tools. A lot of my projects start with something I wanted to use myself and turn into something worth sharing.">
+</picture>
 
 <p align="center">
   <a href="https://iamchump.github.io/NullGlyph/"><picture><source media="(prefers-reduced-motion: reduce)" srcset="assets/explore.png"><img src="assets/explore.gif" alt="Explore NullGlyph" width="223"></picture></a>
